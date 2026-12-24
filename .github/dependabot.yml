@@ -23,6 +23,13 @@ updates:
         update-types:
           - minor
           - patch
+    # Held-below-latest per docs/dependency-policy.md "Holding a dependency
+    # below latest": SDK v0.7.0 requires proto main 3a3aa0c1cb85
+    # (InfoResponse.Examples, field 19); no tagged release does.
+    # Review by 2027-01-31.
+    ignore:
+      - dependency-name: github.com/brokenbots/criteria-adapter-proto
+        versions: [">=0.8.0"]
 
   - package-ecosystem: github-actions
     directory: /

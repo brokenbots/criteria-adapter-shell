@@ -5,8 +5,9 @@
 // (0 → "success", non-zero → "failure"). Stdout and stderr are streamed to the
 // host over the per-session Log stream and captured into bounded buffers
 // (default 4 MiB each). A hard timeout (default 5 minutes) prevents runaway
-// steps. See docs/security/shell-adapter-threat-model.md for the full security
-// design.
+// steps. The README and sandbox.go document the enforced sandbox contract
+// (environment allowlist, PATH reservation, working-directory confinement,
+// and capture/timeout limits).
 //
 // This package depends only on the public SDK (sdk/adapterhost, sdk/pb) so it
 // can be lifted into its own repository without touching the Criteria host.
