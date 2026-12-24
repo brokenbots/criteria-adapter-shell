@@ -112,7 +112,7 @@ cross-build: ## Cross-build all supported platforms into artifact/bin/<os>/<arch
 	done
 ```
 
-**`go.mod`** — updated Go directive from `1.26.3` to `1.26.4` to resolve GO-2026-5037 and GO-2026-5037 (osv-scanner findings).
+**`go.mod`** — updated Go directive from `1.26.3` to `1.26.4` to resolve GO-2026-5037 and GO-2026-5039 (osv-scanner findings).
 
 ---
 
