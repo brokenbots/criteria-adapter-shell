@@ -80,6 +80,6 @@ bug id and a review date.
 
 | Dependency | Held at | Reason (advisory / bug) | Review by |
 | --- | --- | --- | --- |
-| _none_ | | | |
+| `github.com/brokenbots/criteria-adapter-proto` | `v0.7.1-0.20261019051615-3a3aa0c1cb85` | criteria-go-adapter-sdk v0.7.0 requires an unreleased proto commit (proto main `3a3aa0c1cb85`: `InfoResponse.Examples`, field 19) that no tagged proto release carries — released v0.8.0 does not compile SDK v0.7.0. Removable once a proto release containing field 19 ships or SDK stops requiring it. KB-415. | 2027-01-31 |
 
 On the review date the exception must be cleared or re-justified.

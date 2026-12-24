@@ -3,6 +3,9 @@ module github.com/brokenbots/criteria-adapter-shell
 go 1.26.12
 
 require (
+	// Held below latest (v0.8.0) per docs/dependency-policy.md: SDK v0.7.0
+	// requires proto main 3a3aa0c1cb85 (InfoResponse.Examples, field 19);
+	// no released proto carries it. Review by 2027-01-31.
 	github.com/brokenbots/criteria-adapter-proto v0.7.1-0.20261019051615-3a3aa0c1cb85
 	github.com/brokenbots/criteria-go-adapter-sdk v0.7.0
 	google.golang.org/protobuf v1.36.12
